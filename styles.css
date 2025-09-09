@@ -1,0 +1,168 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #1e1e2f;
+  color: #f5f5f5;
+  margin: 0;
+  padding: 20px;
+}
+
+h1, h2 {
+  color: #ffcc00;
+}
+
+p {
+  margin-bottom: 10px;
+}
+
+.example {
+  background: #2c2c40;
+  padding: 15px;
+  border-radius: 8px;
+  margin-bottom: 30px;
+}
+
+button {
+  margin: 5px;
+  padding: 8px 15px;
+  border: none;
+  background: #ffcc00;
+  color: #1e1e2f;
+  font-weight: bold;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #ffaa00;
+}
+
+input, select {
+  margin: 5px 0;
+  padding: 6px;
+  border-radius: 5px;
+  border: 1px solid #444;
+}
+
+a {
+  color: #66ccff;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* Tooltip стилі */
+.tooltip {
+  position: relative;
+  display: inline-block;
+  cursor: pointer;
+  color: #66ccff;
+}
+
+.tooltip .tooltiptext {
+  visibility: hidden;
+  width: 200px;
+  background-color: #444;
+  color: #fff;
+  text-align: center;
+  border-radius: 6px;
+  padding: 8px;
+  position: absolute;
+  z-index: 1;
+  bottom: 125%;
+  left: 50%;
+  margin-left: -100px;
+  opacity: 0;
+  transition: opacity 0.3s;
+}
+
+.tooltip:hover .tooltiptext {
+  visibility: visible;
+  opacity: 1;
+}
+
+/* Таблиця */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+th, td {
+  border: 1px solid #666;
+  padding: 8px;
+  text-align: center;
+}
+
+th {
+  background: #ffcc00;
+  color: #1e1e2f;
+}
+
+/* Tabs */
+.tabs input[type="radio"] {
+  display: none;
+}
+
+.tabs label {
+  padding: 8px 15px;
+  margin-right: 5px;
+  background: #444;
+  color: #fff;
+  border-radius: 5px 5px 0 0;
+  cursor: pointer;
+}
+
+.tabs input[type="radio"]:checked + label {
+  background: #ffcc00;
+  color: #1e1e2f;
+}
+
+.tab-content {
+  display: none;
+  padding: 10px;
+  background: #2c2c40;
+  border-radius: 0 5px 5px 5px;
+  margin-top: -5px;
+}
+
+#tab1:checked ~ #content1,
+#tab2:checked ~ #content2,
+#tab3:checked ~ #content3 {
+  display: block;
+}
+
+/* Buttons with actions */
+.actions input[type="checkbox"] {
+  display: none;
+}
+
+.actions .btn {
+  display: inline-block;
+  padding: 8px 15px;
+  margin: 5px;
+  background: #ffcc00;
+  color: #1e1e2f;
+  font-weight: bold;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.actions .btn:hover {
+  background: #ffaa00;
+}
+
+.actions .msg {
+  display: none;
+  margin: 10px 0;
+  padding: 10px;
+  background: #333;
+  border-left: 4px solid #ffcc00;
+}
+
+#start:checked ~ .msg:first-of-type,
+#stop:checked ~ .msg:nth-of-type(2),
+#replay:checked ~ .msg:nth-of-type(3) {
+  display: block;
+}

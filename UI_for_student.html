@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UI Елементи у світі Dota</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <h1>UI Елементи у світі Dota</h1>
+
+  <h2>1. Перемикач (Radiobutton)</h2>
+  <p><strong>Пояснення:</strong> Використовується, коли користувач має вибрати лише один варіант з кількох.</p>
+  <p>Оберіть улюбленого героя для гри.</p>
+  <div class="example">
+    <label><input type="radio" name="hero" value="Invoker"> Invoker</label><br>
+    <label><input type="radio" name="hero" value="Phantom Assassin"> Phantom Assassin</label><br>
+    <label><input type="radio" name="hero" value="Pudge"> Pudge</label>
+  </div>
+
+  <h2>2. Прапорець (Checkbox)</h2>
+  <p><strong>Пояснення:</strong> Дозволяє вибрати кілька варіантів одночасно.</p>
+  <p>Виберіть предмети, які ви хочете купити.</p>
+  <div class="example">
+    <label><input type="checkbox"> Blink Dagger</label><br>
+    <label><input type="checkbox"> Black King Bar</label><br>
+    <label><input type="checkbox"> Aghanim’s Scepter</label>
+  </div>
+
+  <h2>3. Текстове поле (Text input)</h2>
+  <p><strong>Пояснення:</strong> Використовується для введення тексту, паролів чи електронної пошти.</p>
+  <p>Введіть назву вашої команди чи клану.</p>
+  <div class="example">
+    <input type="text" placeholder="Назва команди"><br><br>
+    <input type="email" placeholder="Ел. пошта капітана"><br><br>
+    <input type="password" placeholder="Пароль для входу в турнір">
+  </div>
+
+  <h2>4. Вкладки (Tabs)</h2>
+<p><strong>Пояснення:</strong> Дає змогу перемикатися між різними розділами в одному вікні.</p>
+<p>Розділи з інформацією про матч.</p>
+
+<div class="example tabs">
+  <input type="radio" id="tab1" name="tab" checked>
+  <label for="tab1">Статистика</label>
+
+  <input type="radio" id="tab2" name="tab">
+  <label for="tab2">Предмети</label>
+
+  <input type="radio" id="tab3" name="tab">
+  <label for="tab3">Мапа</label>
+
+  <div class="tab-content" id="content1">
+    <p>Invoker має 12/1/9 KDA та 720 GPM.</p>
+  </div>
+  <div class="tab-content" id="content2">
+    <p>У гравця є Black King Bar та Aghanim’s Scepter.</p>
+  </div>
+  <div class="tab-content" id="content3">
+    <p>Radiant контролює верхню частину карти.</p>
+  </div>
+</div>
+
+<h2>5. Кнопка (Button)</h2>
+<p><strong>Пояснення:</strong> Використовується для запуску дії: підтвердження, відправки чи запуску процесу.</p>
+<p>Кнопки для керування діями.</p>
+
+<div class="example actions">
+  <input type="checkbox" id="start">
+  <label for="start" class="btn">Почати матч</label>
+  <div class="msg">Матч розпочався!</div>
+
+  <input type="checkbox" id="stop">
+  <label for="stop" class="btn">Зупинити</label>
+  <div class="msg">Матч зупинено!</div>
+
+  <input type="checkbox" id="replay">
+  <label for="replay" class="btn">Показати реплей</label>
+  <div class="msg">Відкрито повтор гри.</div>
+</div>
+
+
+  <h2>6. Текстова мітка (Text label)</h2>
+  <p><strong>Пояснення:</strong> Описує або позначає поля вводу, щоб користувачу було зрозуміло, що вводити.</p>
+  <p>Мітки для вводу інформації про гравця.</p>
+  <div class="example">
+    <label for="nickname">Нікнейм:</label>
+    <input type="text" id="nickname"><br><br>
+    <label for="rank">Ранг MMR:</label>
+    <input type="number" id="rank">
+  </div>
+
+  <h2>7. Посилання (Link)</h2>
+  <p><strong>Пояснення:</strong> Дозволяє переходити на інші сторінки чи ресурси.</p>
+  <p>Корисні ресурси для гравців Dota 2.</p>
+  <div class="example">
+    <a href="https://www.dota2.com" target="_blank">Офіційний сайт Dota 2</a><br>
+    <a href="https://liquipedia.net/dota2/Main_Page" target="_blank">Liquipedia</a><br>
+    <a href="https://www.dotabuff.com" target="_blank">Dotabuff</a>
+  </div>
+
+  <h2>8. Підказка (Tooltip)</h2>
+  <p><strong>Пояснення:</strong> Короткий текст, що з’являється при наведенні на елемент для додаткової інформації.</p>
+  <p>Пояснення предметів та здібностей.</p>
+  <div class="example">
+    <div class="tooltip">Aghanim’s Scepter
+      <span class="tooltiptext">Покращує ульт героя</span>
+    </div><br><br>
+    <div class="tooltip">Black King Bar
+      <span class="tooltiptext">Дає 60% імунітетУ до магії на 9/8/7/6 секунд</span>
+    </div>
+  </div>
+
+  <h2>9. Випадний список (Dropdown list)</h2>
+  <p><strong>Пояснення:</strong> Дозволяє обрати один варіант із переліку.</p>
+  <p>Налаштування матчу для тренування:</p>
+  <div class="example">
+  <p>Оберіть тип матчу:</p>
+    <select id="match-type">
+      <option>Оберіть тип матчу</option>
+      <option>Рейтинговий матч</option>
+      <option>Без рейтингу</option>
+    </select><br><br>
+
+  <p>Якщо обрали "Без рейтингу", оберіть режим гри:</p>
+    <select id="game-mode">
+      <option>Оберіть режим гри</option>
+      <option>All Pick</option>
+      <option>Turbo</option>
+      <option>Single Draft</option>
+      <option>Random Draft</option>
+      <option>Ability Draft</option>
+    </select><br><br>
+
+  <p>Оберіть роль героя:</p>
+    <select>
+      <option>Оберіть роль</option>
+      <option>Повна підтримка</option>
+      <option>Підтримка</option>
+      <option>Складна лінія</option>
+      <option>Центральна лінія</option>
+      <option>Легка лінія</option>
+    </select>
+  </div>
+
+  <h2>10. Таблиця даних (Data grid)</h2>
+  <p><strong>Пояснення:</strong> Використовується для відображення даних у структурованому вигляді — у рядках і стовпцях.</p>
+  <p>Список гравців і їх результати.</p>
+  <div class="example">
+    <table>
+      <tr>
+        <th>Ранг</th>
+        <th>Гравець</th>
+        <th>MMR</th>
+      </tr>
+      <tr>
+        <td>1</td>
+        <td>CEO of DotA</td>
+        <td>11000+</td>
+      </tr>
+      <tr>
+        <td>2</td>
+        <td>Dog.dnm</td>
+        <td>10800</td>
+      </tr>
+      <tr>
+        <td>3</td>
+        <td>PAPA`SMURF灬</td>
+        <td>10500</td>
+      </tr>
+    </table>
+  </div>
+</body>
+</html>
